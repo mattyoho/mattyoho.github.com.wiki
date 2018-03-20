@@ -1,3 +1,3 @@
 [[Root page|Page]]
 [[Subdir page|Subdir/Page]]
-[Subdir page](SubPage.md)
+[Subdir page](Subpage.md)
